@@ -1,5 +1,5 @@
 window.dashboardData = {
-  "updatedTimeLabel": "09:07 CET",
+  "updatedTimeLabel": "09:37 CET",
   "updatedAtLabel": "02 Dec 2026 · last bot update",
   "assets": [
     {
@@ -7,13 +7,13 @@ window.dashboardData = {
       "key": "IE0005E8B9S4",
       "name": "Amundi Russell 1000 Growth UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 512.9000244140625,
+      "price": 519.5,
       "ath": 579.7999877929688,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2025-10-09",
-        "close": 513.5,
+        "date": "2025-10-27",
+        "close": 522.5,
         "historyStart": "2024-10-07",
         "monthsAgo": 13
       }
@@ -23,15 +23,15 @@ window.dashboardData = {
       "key": "IE00B4K48X80",
       "name": "iShares Core MSCI Europe UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 105.19999694824219,
+      "price": 106.12000274658203,
       "ath": 108.68000030517578,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-07-03",
-        "close": 105.83999633789062,
+        "date": "2026-08-04",
+        "close": 106.55999755859375,
         "historyStart": "2009-10-20",
-        "monthsAgo": 4
+        "monthsAgo": 3
       }
     },
     {
@@ -39,7 +39,7 @@ window.dashboardData = {
       "key": "IE00BKM4GZ66",
       "name": "iShares Core MSCI Emerging Markets IMI UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 45.06700134277344,
+      "price": 45.125,
       "ath": 51.00600051879883,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -55,13 +55,13 @@ window.dashboardData = {
       "key": "IE00BF4RFH31",
       "name": "iShares MSCI World Small Cap UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 9.166999816894531,
+      "price": 9.253999710083008,
       "ath": 9.362000465393066,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-06-25",
-        "close": 9.196000099182129,
+        "date": "2026-07-01",
+        "close": 9.291999816894531,
         "historyStart": "2018-04-26",
         "monthsAgo": 5
       }
@@ -71,7 +71,7 @@ window.dashboardData = {
       "key": "IE00B53QDK08",
       "name": "Xtrackers MSCI Japan UCITS ETF",
       "category": "TR-GROW",
-      "price": 103.98999786376953,
+      "price": 105.01499938964844,
       "ath": 111.6050033569336,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -87,15 +87,15 @@ window.dashboardData = {
       "key": "LU2611732046",
       "name": "Amundi DAX UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 189.1199951171875,
+      "price": 190.60000610351562,
       "ath": 200.89999389648438,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-01-12",
-        "close": 189.90199279785156,
+        "date": "2026-07-03",
+        "close": 191.9553985595703,
         "historyStart": "2013-01-02",
-        "monthsAgo": 10
+        "monthsAgo": 4
       }
     },
     {
@@ -103,15 +103,15 @@ window.dashboardData = {
       "key": "IE00BYXVGZ48",
       "name": "Fidelity Global Quality Income UCITS ETF INC-USD",
       "category": "COMD-DIVIDENS",
-      "price": 11.350000381469727,
+      "price": 11.420000076293945,
       "ath": 12.045000076293945,
       "currency": "USD",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-05-20",
-        "close": 11.350000381469727,
+        "date": "2026-06-15",
+        "close": 11.475000381469727,
         "historyStart": "2017-03-27",
-        "monthsAgo": 6
+        "monthsAgo": 5
       }
     },
     {
@@ -119,15 +119,15 @@ window.dashboardData = {
       "key": "IE00B5SSQT16",
       "name": "HSBC MSCI Emerging Markets UCITS ETF USD",
       "category": "COMD-DIVIDENS",
-      "price": 13.844499588012695,
+      "price": 13.875499725341797,
       "ath": 16.00749969482422,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2025-10-24",
-        "close": 13.863900184631348,
+        "date": "2026-05-04",
+        "close": 13.92300033569336,
         "historyStart": "2011-09-07",
-        "monthsAgo": 13
+        "monthsAgo": 6
       }
     },
     {
@@ -135,7 +135,7 @@ window.dashboardData = {
       "key": "IE00BYYXBF44",
       "name": "Invesco FTSE EM High Dividend Low Volatility UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 26.2549991607666,
+      "price": 26.264999389648438,
       "ath": 29.274999618530273,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -151,12 +151,15 @@ window.dashboardData = {
       "key": "DE000A0H0744",
       "name": "iShares Dow Jones Asia Pacific Select Dividend 50 UCITS ETF (DE)",
       "category": "COMD-DIVIDENS",
-      "price": 32.474998474121094,
+      "price": 33.095001220703125,
       "ath": 34.70000076293945,
       "currency": "EUR",
       "firstPriceLevel": {
-        "status": "at_history_start",
-        "historyStart": "2008-01-02"
+        "status": "found",
+        "date": "2013-03-27",
+        "close": 33.209999084472656,
+        "historyStart": "2008-01-02",
+        "monthsAgo": 164
       }
     },
     {
@@ -164,13 +167,13 @@ window.dashboardData = {
       "key": "DE000A0F5UH1",
       "name": "iShares STOXX Global Select Dividend 100 UCITS ETF (DE)",
       "category": "COMD-DIVIDENS",
-      "price": 39.95500183105469,
+      "price": 40.2400016784668,
       "ath": 41.130001068115234,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-08-04",
-        "close": 39.95500183105469,
+        "date": "2026-08-12",
+        "close": 40.244998931884766,
         "historyStart": "2009-09-25",
         "monthsAgo": 3
       }
@@ -180,13 +183,13 @@ window.dashboardData = {
       "key": "IE00B5M1WJ87",
       "name": "SPDR S&P Euro Dividend Aristocrats UCITS ETF (Dist)",
       "category": "COMD-DIVIDENS",
-      "price": 31.1200008392334,
+      "price": 31.334999084472656,
       "ath": 31.920000076293945,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-08-06",
-        "close": 31.170000076293945,
+        "date": "2026-08-28",
+        "close": 31.350000381469727,
         "historyStart": "2012-02-29",
         "monthsAgo": 3
       }
@@ -196,13 +199,13 @@ window.dashboardData = {
       "key": "LU0671493277",
       "name": "UBS MSCI EMU Small Cap UCITS ETF EUR dis",
       "category": "COMD-DIVIDENS",
-      "price": 146.4600067138672,
+      "price": 147.7899932861328,
       "ath": 160.0399932861328,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-01-09",
-        "close": 147.1300048828125,
+        "date": "2026-01-26",
+        "close": 148.49000549316406,
         "historyStart": "2016-01-27",
         "monthsAgo": 10
       }
@@ -212,7 +215,7 @@ window.dashboardData = {
       "key": "NL0011683594",
       "name": "VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 56.41999816894531,
+      "price": 56.66999816894531,
       "ath": 57.83000183105469,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -228,15 +231,15 @@ window.dashboardData = {
       "key": "IE00B8GKDB10",
       "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 69.50499725341797,
+      "price": 69.92500305175781,
       "ath": 70.79499816894531,
       "currency": "GBP",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-07-28",
-        "close": 69.79499816894531,
+        "date": "2026-08-13",
+        "close": 69.9800033569336,
         "historyStart": "2013-05-21",
-        "monthsAgo": 4
+        "monthsAgo": 3
       }
     },
     {
@@ -244,13 +247,13 @@ window.dashboardData = {
       "key": "IE00B3RBWM25",
       "name": "Vanguard FTSE All-World UCITS ETF (USD) Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 176.25,
+      "price": 177.5500030517578,
       "ath": 190.35000610351562,
       "currency": "USD",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-04-17",
-        "close": 176.6699981689453,
+        "date": "2026-05-01",
+        "close": 177.63999938964844,
         "historyStart": "2012-05-22",
         "monthsAgo": 7
       }
@@ -260,7 +263,7 @@ window.dashboardData = {
       "key": "IE00BZ56RN96",
       "name": "WisdomTree Global Quality Dividend Growth UCITS ETF USD",
       "category": "COMD-DIVIDENS",
-      "price": 37.29999923706055,
+      "price": 37.584999084472656,
       "ath": 37.98500061035156,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -276,15 +279,12 @@ window.dashboardData = {
       "key": "IE00BYXG2H39",
       "name": "iShares Nasdaq US Biotechnology UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 10.789999961853027,
+      "price": 10.973999977111816,
       "ath": 11.10200023651123,
       "currency": "USD",
       "firstPriceLevel": {
-        "status": "found",
-        "date": "2026-08-25",
-        "close": 10.795000076293945,
-        "historyStart": "2017-10-19",
-        "monthsAgo": 3
+        "status": "not_reached",
+        "historyStart": "2017-10-19"
       }
     },
     {
@@ -292,15 +292,15 @@ window.dashboardData = {
       "key": "LU1598688189",
       "name": "Amundi MSCI Europe Growth UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 211.6999969482422,
+      "price": 213.5500030517578,
       "ath": 223.0500030517578,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-02-20",
-        "close": 212.0,
+        "date": "2026-05-25",
+        "close": 214.75,
         "historyStart": "2024-04-25",
-        "monthsAgo": 9
+        "monthsAgo": 6
       }
     },
     {
