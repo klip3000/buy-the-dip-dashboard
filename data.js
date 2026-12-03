@@ -1,5 +1,5 @@
 window.dashboardData = {
-  "updatedTimeLabel": "10:37 CET",
+  "updatedTimeLabel": "11:07 CET",
   "updatedAtLabel": "03 Dec 2026 · last bot update",
   "assets": [
     {
@@ -7,13 +7,13 @@ window.dashboardData = {
       "key": "IE0005E8B9S4",
       "name": "Amundi Russell 1000 Growth UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 525.9000244140625,
+      "price": 522.7000122070312,
       "ath": 579.7999877929688,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2025-10-29",
-        "close": 528.4000244140625,
+        "date": "2025-10-28",
+        "close": 525.7000122070312,
         "historyStart": "2024-10-07",
         "monthsAgo": 13
       }
@@ -23,7 +23,7 @@ window.dashboardData = {
       "key": "IE00B4K48X80",
       "name": "iShares Core MSCI Europe UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 107.37999725341797,
+      "price": 107.33999633789062,
       "ath": 108.68000030517578,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -39,7 +39,7 @@ window.dashboardData = {
       "key": "IE00BKM4GZ66",
       "name": "iShares Core MSCI Emerging Markets IMI UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 45.619998931884766,
+      "price": 45.62099838256836,
       "ath": 51.00600051879883,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -55,15 +55,12 @@ window.dashboardData = {
       "key": "IE00BF4RFH31",
       "name": "iShares MSCI World Small Cap UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 9.324999809265137,
+      "price": 9.329999923706055,
       "ath": 9.362000465393066,
       "currency": "EUR",
       "firstPriceLevel": {
-        "status": "found",
-        "date": "2026-08-14",
-        "close": 9.32699966430664,
-        "historyStart": "2018-04-26",
-        "monthsAgo": 3
+        "status": "not_reached",
+        "historyStart": "2018-04-26"
       }
     },
     {
@@ -71,7 +68,7 @@ window.dashboardData = {
       "key": "IE00B53QDK08",
       "name": "Xtrackers MSCI Japan UCITS ETF",
       "category": "TR-GROW",
-      "price": 106.37999725341797,
+      "price": 106.36499786376953,
       "ath": 111.6050033569336,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -151,7 +148,7 @@ window.dashboardData = {
       "key": "DE000A0H0744",
       "name": "iShares Dow Jones Asia Pacific Select Dividend 50 UCITS ETF (DE)",
       "category": "COMD-DIVIDENS",
-      "price": 33.23500061035156,
+      "price": 33.244998931884766,
       "ath": 34.70000076293945,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -167,7 +164,7 @@ window.dashboardData = {
       "key": "DE000A0F5UH1",
       "name": "iShares STOXX Global Select Dividend 100 UCITS ETF (DE)",
       "category": "COMD-DIVIDENS",
-      "price": 40.474998474121094,
+      "price": 40.45500183105469,
       "ath": 41.130001068115234,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -183,7 +180,7 @@ window.dashboardData = {
       "key": "IE00B5M1WJ87",
       "name": "SPDR S&P Euro Dividend Aristocrats UCITS ETF (Dist)",
       "category": "COMD-DIVIDENS",
-      "price": 31.485000610351562,
+      "price": 31.489999771118164,
       "ath": 31.920000076293945,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -215,7 +212,7 @@ window.dashboardData = {
       "key": "NL0011683594",
       "name": "VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 57.09000015258789,
+      "price": 57.02000045776367,
       "ath": 57.83000183105469,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -247,7 +244,7 @@ window.dashboardData = {
       "key": "IE00B3RBWM25",
       "name": "Vanguard FTSE All-World UCITS ETF (USD) Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 178.16639709472656,
+      "price": 177.92160034179688,
       "ath": 190.35000610351562,
       "currency": "USD",
       "firstPriceLevel": {
@@ -279,7 +276,7 @@ window.dashboardData = {
       "key": "IE00BYXG2H39",
       "name": "iShares Nasdaq US Biotechnology UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 11.21500015258789,
+      "price": 11.239999771118164,
       "ath": 11.350000381469727,
       "currency": "USD",
       "firstPriceLevel": {
