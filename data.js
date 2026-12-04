@@ -1,5 +1,5 @@
 window.dashboardData = {
-  "updatedTimeLabel": "11:37 CET",
+  "updatedTimeLabel": "12:07 CET",
   "updatedAtLabel": "04 Dec 2026 · last bot update",
   "assets": [
     {
@@ -23,7 +23,7 @@ window.dashboardData = {
       "key": "IE00B4K48X80",
       "name": "iShares Core MSCI Europe UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 107.30000305175781,
+      "price": 107.36000061035156,
       "ath": 108.68000030517578,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -39,7 +39,7 @@ window.dashboardData = {
       "key": "IE00BKM4GZ66",
       "name": "iShares Core MSCI Emerging Markets IMI UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 44.84700012207031,
+      "price": 44.9109992980957,
       "ath": 51.00600051879883,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -55,15 +55,12 @@ window.dashboardData = {
       "key": "IE00BF4RFH31",
       "name": "iShares MSCI World Small Cap UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 9.329999923706055,
+      "price": 9.345000267028809,
       "ath": 9.362000465393066,
       "currency": "EUR",
       "firstPriceLevel": {
-        "status": "found",
-        "date": "2026-12-03",
-        "close": 9.343000411987305,
-        "historyStart": "2018-04-26",
-        "monthsAgo": 0
+        "status": "not_reached",
+        "historyStart": "2018-04-26"
       }
     },
     {
@@ -71,7 +68,7 @@ window.dashboardData = {
       "key": "IE00B53QDK08",
       "name": "Xtrackers MSCI Japan UCITS ETF",
       "category": "TR-GROW",
-      "price": 105.43000030517578,
+      "price": 105.62000274658203,
       "ath": 111.6050033569336,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -103,13 +100,13 @@ window.dashboardData = {
       "key": "IE00BYXVGZ48",
       "name": "Fidelity Global Quality Income UCITS ETF INC-USD",
       "category": "COMD-DIVIDENS",
-      "price": 11.335000038146973,
+      "price": 11.364999771118164,
       "ath": 12.045000076293945,
       "currency": "USD",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-05-20",
-        "close": 11.350000381469727,
+        "date": "2026-05-29",
+        "close": 11.380000114440918,
         "historyStart": "2017-03-27",
         "monthsAgo": 6
       }
@@ -119,7 +116,7 @@ window.dashboardData = {
       "key": "IE00B5SSQT16",
       "name": "HSBC MSCI Emerging Markets UCITS ETF USD",
       "category": "COMD-DIVIDENS",
-      "price": 13.753999710083008,
+      "price": 13.817000389099121,
       "ath": 16.00749969482422,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -135,7 +132,7 @@ window.dashboardData = {
       "key": "IE00BYYXBF44",
       "name": "Invesco FTSE EM High Dividend Low Volatility UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 25.885000228881836,
+      "price": 25.90999984741211,
       "ath": 29.274999618530273,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -151,7 +148,7 @@ window.dashboardData = {
       "key": "DE000A0H0744",
       "name": "iShares Dow Jones Asia Pacific Select Dividend 50 UCITS ETF (DE)",
       "category": "COMD-DIVIDENS",
-      "price": 33.154998779296875,
+      "price": 33.20000076293945,
       "ath": 34.70000076293945,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -167,13 +164,13 @@ window.dashboardData = {
       "key": "DE000A0F5UH1",
       "name": "iShares STOXX Global Select Dividend 100 UCITS ETF (DE)",
       "category": "COMD-DIVIDENS",
-      "price": 40.3849983215332,
+      "price": 40.40999984741211,
       "ath": 41.130001068115234,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-08-14",
-        "close": 40.39500045776367,
+        "date": "2026-09-03",
+        "close": 40.525001525878906,
         "historyStart": "2009-09-25",
         "monthsAgo": 3
       }
@@ -183,7 +180,7 @@ window.dashboardData = {
       "key": "IE00B5M1WJ87",
       "name": "SPDR S&P Euro Dividend Aristocrats UCITS ETF (Dist)",
       "category": "COMD-DIVIDENS",
-      "price": 31.520000457763672,
+      "price": 31.530000686645508,
       "ath": 31.920000076293945,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -215,7 +212,7 @@ window.dashboardData = {
       "key": "NL0011683594",
       "name": "VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 56.849998474121094,
+      "price": 56.88999938964844,
       "ath": 57.83000183105469,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -231,7 +228,7 @@ window.dashboardData = {
       "key": "IE00B8GKDB10",
       "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 70.66000366210938,
+      "price": 70.6449966430664,
       "ath": 70.79499816894531,
       "currency": "GBP",
       "firstPriceLevel": {
@@ -247,7 +244,7 @@ window.dashboardData = {
       "key": "IE00B3RBWM25",
       "name": "Vanguard FTSE All-World UCITS ETF (USD) Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 176.94000244140625,
+      "price": 177.0,
       "ath": 190.35000610351562,
       "currency": "USD",
       "firstPriceLevel": {
@@ -263,13 +260,13 @@ window.dashboardData = {
       "key": "IE00BZ56RN96",
       "name": "WisdomTree Global Quality Dividend Growth UCITS ETF USD",
       "category": "COMD-DIVIDENS",
-      "price": 37.71500015258789,
+      "price": 37.80500030517578,
       "ath": 37.98500061035156,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-11-11",
-        "close": 37.71500015258789,
+        "date": "2026-11-12",
+        "close": 37.86000061035156,
         "historyStart": "2022-04-29",
         "monthsAgo": 0
       }
@@ -279,7 +276,7 @@ window.dashboardData = {
       "key": "IE00BYXG2H39",
       "name": "iShares Nasdaq US Biotechnology UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 11.26200008392334,
+      "price": 11.288000106811523,
       "ath": 11.380000114440918,
       "currency": "USD",
       "firstPriceLevel": {
