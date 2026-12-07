@@ -1,5 +1,5 @@
 window.dashboardData = {
-  "updatedTimeLabel": "17:33 CET",
+  "updatedTimeLabel": "17:37 CET",
   "updatedAtLabel": "07 Dec 2026 · last bot update",
   "assets": [
     {
@@ -7,15 +7,15 @@ window.dashboardData = {
       "key": "IE0005E8B9S4",
       "name": "Amundi Russell 1000 Growth UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 500.70001220703125,
+      "price": 499.3500061035156,
       "ath": 579.7999877929688,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2025-02-10",
-        "close": 500.79998779296875,
+        "date": "2025-01-22",
+        "close": 500.1000061035156,
         "historyStart": "2024-10-07",
-        "monthsAgo": 21
+        "monthsAgo": 22
       }
     },
     {
@@ -39,7 +39,7 @@ window.dashboardData = {
       "key": "IE00BKM4GZ66",
       "name": "iShares Core MSCI Emerging Markets IMI UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 43.91400146484375,
+      "price": 43.93000030517578,
       "ath": 51.00600051879883,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -87,15 +87,15 @@ window.dashboardData = {
       "key": "LU2611732046",
       "name": "Amundi DAX UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 192.44000244140625,
+      "price": 192.13999938964844,
       "ath": 200.89999389648438,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-08-03",
-        "close": 193.59930419921875,
+        "date": "2026-07-06",
+        "close": 192.24099731445312,
         "historyStart": "2013-01-02",
-        "monthsAgo": 4
+        "monthsAgo": 5
       }
     },
     {
@@ -103,7 +103,7 @@ window.dashboardData = {
       "key": "IE00BYXVGZ48",
       "name": "Fidelity Global Quality Income UCITS ETF INC-USD",
       "category": "COMD-DIVIDENS",
-      "price": 11.289999961853027,
+      "price": 11.28499984741211,
       "ath": 12.045000076293945,
       "currency": "USD",
       "firstPriceLevel": {
@@ -135,7 +135,7 @@ window.dashboardData = {
       "key": "IE00BYYXBF44",
       "name": "Invesco FTSE EM High Dividend Low Volatility UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 26.05500030517578,
+      "price": 26.030000686645508,
       "ath": 29.274999618530273,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -215,7 +215,7 @@ window.dashboardData = {
       "key": "NL0011683594",
       "name": "VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 56.84000015258789,
+      "price": 56.869998931884766,
       "ath": 57.83000183105469,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -231,7 +231,7 @@ window.dashboardData = {
       "key": "IE00B8GKDB10",
       "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 70.08721923828125,
+      "price": 70.1050033569336,
       "ath": 70.83000183105469,
       "currency": "GBP",
       "firstPriceLevel": {
@@ -247,7 +247,7 @@ window.dashboardData = {
       "key": "IE00B3RBWM25",
       "name": "Vanguard FTSE All-World UCITS ETF (USD) Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 174.75,
+      "price": 174.8000030517578,
       "ath": 190.35000610351562,
       "currency": "USD",
       "firstPriceLevel": {
