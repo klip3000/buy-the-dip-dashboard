@@ -249,6 +249,35 @@
       font-variant-numeric: tabular-nums;
     }
 
+    .price-trends {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      font-size: 0.75rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .price-trend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      column-gap: 4px;
+      color: var(--muted);
+    }
+
+    .trend-value {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .trend-up {
+      color: #176b5a;
+    }
+
+    .trend-down {
+      color: #a02e37;
+    }
+
     .history-band {
       display: grid;
       grid-template-columns: minmax(0, 1fr) auto;
@@ -590,6 +619,28 @@
       day: "numeric", month: "short", year: "numeric", timeZone: "UTC"
     });
 
+    const trendWindows = [["1session", "1 HT"], ["7d", "7 T"], ["30d", "30 T"]];
+    const trendPercentFormat = new Intl.NumberFormat("de-DE", {
+      style: "percent", signDisplay: "exceptZero", minimumFractionDigits: 2, maximumFractionDigits: 2,
+    });
+
+    function priceTrendsTemplate(changes) {
+      const trends = trendWindows.map(([key, label]) => {
+        const change = changes?.[key];
+        if (!Number.isFinite(change?.percent)) {
+          return `<span class="price-trend"><span>${label}</span><span class="trend-value" title="No comparison price">&ndash;</span></span>`;
+        }
+
+        const percent = Number(change.percent.toFixed(2));
+        const direction = percent > 0 ? ["up", "&uarr;"] : percent < 0 ? ["down", "&darr;"] : ["flat", "&rarr;"];
+        const date = historyDateFormat.format(new Date(change.date));
+        return `<span class="price-trend" title="Compared with the close on ${date}">
+          <span>${label}</span><span class="trend-value trend-${direction[0]}"><span aria-hidden="true">${direction[1]}</span> ${trendPercentFormat.format(percent / 100)}</span>
+        </span>`;
+      });
+      return `<div class="price-trends" role="group" aria-label="Price changes">${trends.join("")}</div>`;
+    }
+
     function priceHistoryTemplate(asset) {
       const level = asset.firstPriceLevel;
       if (!level) return "";
@@ -643,6 +694,7 @@
               <div class="number-line">
                 <span>${unavailable ? asset.error : `${percentageOfAth}% of ATH`}</span>
               </div>
+              ${priceTrendsTemplate(asset.priceChanges)}
             </div>
             <div class="drawdown${unavailable ? "" : ` ${severity}`}">
               ${unavailable ? "N/A" : `${drawdown.toFixed(2)}%<span class="drawdown-label">below ATH</span>`}
