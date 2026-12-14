@@ -1,5 +1,5 @@
 window.dashboardData = {
-  "updatedTimeLabel": "12:37 CET",
+  "updatedTimeLabel": "13:07 CET",
   "updatedAtLabel": "14 Dec 2026 · last bot update",
   "assets": [
     {
@@ -37,7 +37,7 @@ window.dashboardData = {
       "key": "IE00B4K48X80",
       "name": "iShares Core MSCI Europe UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 105.23999786376953,
+      "price": 105.31999969482422,
       "ath": 108.68000030517578,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -49,15 +49,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": 0.057042744266655454,
+          "percent": 0.13310457239230633,
           "date": "2026-12-11"
         },
         "7d": {
-          "percent": -1.6448618095611822,
+          "percent": -1.5700937431549322,
           "date": "2026-12-07"
         },
         "30d": {
-          "percent": -2.699709411495499,
+          "percent": -2.6257432240454626,
           "date": "2026-11-13"
         }
       }
@@ -67,7 +67,7 @@ window.dashboardData = {
       "key": "IE00BKM4GZ66",
       "name": "iShares Core MSCI Emerging Markets IMI UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 43.68000030517578,
+      "price": 43.73500061035156,
       "ath": 51.00600051879883,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -79,15 +79,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.5985037060109222,
+          "percent": -0.4733408719243437,
           "date": "2026-12-11"
         },
         "7d": {
-          "percent": -0.437639805710599,
+          "percent": -0.312274417513525,
           "date": "2026-12-07"
         },
         "30d": {
-          "percent": -2.9290207593178574,
+          "percent": -2.806792429541105,
           "date": "2026-11-13"
         }
       }
@@ -97,27 +97,27 @@ window.dashboardData = {
       "key": "IE00BF4RFH31",
       "name": "iShares MSCI World Small Cap UCITS ETF Acc",
       "category": "TR-GROW",
-      "price": 9.111000061035156,
+      "price": 9.128999710083008,
       "ath": 9.380999565124512,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-06-19",
-        "close": 9.116000175476074,
+        "date": "2026-06-22",
+        "close": 9.152000427246094,
         "historyStart": "2018-04-26",
         "monthsAgo": 5
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.2627276107864729,
+          "percent": -0.06568712258875342,
           "date": "2026-12-11"
         },
         "7d": {
-          "percent": -1.0749183138085483,
+          "percent": -0.8794823857597112,
           "date": "2026-12-07"
         },
         "30d": {
-          "percent": -1.3640835553703545,
+          "percent": -1.1692189008183917,
           "date": "2026-11-13"
         }
       }
@@ -127,27 +127,27 @@ window.dashboardData = {
       "key": "IE00B53QDK08",
       "name": "Xtrackers MSCI Japan UCITS ETF",
       "category": "TR-GROW",
-      "price": 101.5999984741211,
+      "price": 101.83999633789062,
       "ath": 111.6050033569336,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-06-15",
-        "close": 101.66999816894531,
+        "date": "2026-06-16",
+        "close": 102.12000274658203,
         "historyStart": "2008-01-02",
         "monthsAgo": 5
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.32375338964649725,
+          "percent": -0.08829978123779947,
           "date": "2026-12-11"
         },
         "7d": {
-          "percent": -1.8689381557403073,
+          "percent": -1.6371345576520868,
           "date": "2026-12-07"
         },
         "30d": {
-          "percent": -2.081730548996541,
+          "percent": -1.850429605638404,
           "date": "2026-11-13"
         }
       }
@@ -187,7 +187,7 @@ window.dashboardData = {
       "key": "IE00BYXVGZ48",
       "name": "Fidelity Global Quality Income UCITS ETF INC-USD",
       "category": "COMD-DIVIDENS",
-      "price": 10.975500106811523,
+      "price": 10.979999542236328,
       "ath": 12.045000076293945,
       "currency": "USD",
       "firstPriceLevel": {
@@ -199,15 +199,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.4941036036180124,
+          "percent": -0.4533108970565136,
           "date": "2026-12-11"
         },
         "7d": {
-          "percent": -2.5699088121451275,
+          "percent": -2.5299670874431746,
           "date": "2026-12-07"
         },
         "30d": {
-          "percent": -6.3124202829225595,
+          "percent": -6.274012810739893,
           "date": "2026-11-13"
         }
       }
@@ -217,7 +217,7 @@ window.dashboardData = {
       "key": "IE00B5SSQT16",
       "name": "HSBC MSCI Emerging Markets UCITS ETF USD",
       "category": "COMD-DIVIDENS",
-      "price": 13.38599967956543,
+      "price": 13.404000282287598,
       "ath": 16.00749969482422,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -229,15 +229,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.6936469349694496,
+          "percent": -0.560106351367029,
           "date": "2026-12-11"
         },
         "7d": {
-          "percent": -0.6899652151912017,
+          "percent": -0.5564196806567168,
           "date": "2026-12-07"
         },
         "30d": {
-          "percent": -3.4825924015078114,
+          "percent": -3.352802206412686,
           "date": "2026-11-13"
         }
       }
@@ -247,7 +247,7 @@ window.dashboardData = {
       "key": "IE00BYYXBF44",
       "name": "Invesco FTSE EM High Dividend Low Volatility UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 25.4950008392334,
+      "price": 25.530000686645508,
       "ath": 29.274999618530273,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -259,15 +259,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.29330800346470953,
+          "percent": -0.15642944331676345,
           "date": "2026-12-11"
         },
         "7d": {
-          "percent": -2.1868393751975357,
+          "percent": -2.052560277959925,
           "date": "2026-12-07"
         },
         "30d": {
-          "percent": -1.9423044644869325,
+          "percent": -1.8076896667480469,
           "date": "2026-11-13"
         }
       }
@@ -277,7 +277,7 @@ window.dashboardData = {
       "key": "DE000A0H0744",
       "name": "iShares Dow Jones Asia Pacific Select Dividend 50 UCITS ETF (DE)",
       "category": "COMD-DIVIDENS",
-      "price": 32.310001373291016,
+      "price": 32.30500030517578,
       "ath": 34.70000076293945,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -286,15 +286,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.7830408849114012,
+          "percent": -0.7983980730770224,
           "date": "2026-12-11"
         },
         "7d": {
-          "percent": -2.5192308732554958,
+          "percent": -2.5343193271585407,
           "date": "2026-12-07"
         },
         "30d": {
-          "percent": -3.3502809502259034,
+          "percent": -3.365240770954536,
           "date": "2026-11-13"
         }
       }
@@ -304,7 +304,7 @@ window.dashboardData = {
       "key": "DE000A0F5UH1",
       "name": "iShares STOXX Global Select Dividend 100 UCITS ETF (DE)",
       "category": "COMD-DIVIDENS",
-      "price": 39.07500076293945,
+      "price": 39.11000061035156,
       "ath": 41.130001068115234,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -316,15 +316,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.03837142386771131,
+          "percent": 0.051165151408549825,
           "date": "2026-12-11"
         },
         "7d": {
-          "percent": -2.931313560715376,
+          "percent": -2.8443682210471777,
           "date": "2026-12-07"
         },
         "30d": {
-          "percent": -4.263133461508661,
+          "percent": -4.177381045510275,
           "date": "2026-11-13"
         }
       }
@@ -334,7 +334,7 @@ window.dashboardData = {
       "key": "IE00B5M1WJ87",
       "name": "SPDR S&P Euro Dividend Aristocrats UCITS ETF (Dist)",
       "category": "COMD-DIVIDENS",
-      "price": 31.18000030517578,
+      "price": 31.204999923706055,
       "ath": 31.920000076293945,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -346,15 +346,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": 0.2733590406763131,
+          "percent": 0.3537565936022391,
           "date": "2026-12-11"
         },
         "7d": {
-          "percent": -1.7798094790387853,
+          "percent": -1.7010581233312227,
           "date": "2026-12-07"
         },
         "30d": {
-          "percent": -2.0728638324408633,
+          "percent": -1.9943474429607533,
           "date": "2026-11-13"
         }
       }
@@ -394,7 +394,7 @@ window.dashboardData = {
       "key": "NL0011683594",
       "name": "VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 55.52000045776367,
+      "price": 55.56999969482422,
       "ath": 57.83000183105469,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -406,15 +406,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.03601090643496896,
+          "percent": 0.05401292546340919,
           "date": "2026-12-11"
         },
         "7d": {
-          "percent": -2.2535190079046807,
+          "percent": -2.165492180911488,
           "date": "2026-12-07"
         },
         "30d": {
-          "percent": -3.393075903114795,
+          "percent": -3.3060753184644853,
           "date": "2026-11-13"
         }
       }
@@ -424,7 +424,7 @@ window.dashboardData = {
       "key": "IE00B8GKDB10",
       "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 68.55500030517578,
+      "price": 68.69000244140625,
       "ath": 70.83000183105469,
       "currency": "GBP",
       "firstPriceLevel": {
@@ -436,15 +436,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.3995372926967278,
+          "percent": -0.203398788208764,
           "date": "2026-12-11"
         },
         "7d": {
-          "percent": -2.0922542246875286,
+          "percent": -1.899449108002571,
           "date": "2026-12-07"
         },
         "30d": {
-          "percent": -2.7105600397055563,
+          "percent": -2.5189725235675975,
           "date": "2026-11-13"
         }
       }
@@ -454,7 +454,7 @@ window.dashboardData = {
       "key": "IE00B3RBWM25",
       "name": "Vanguard FTSE All-World UCITS ETF (USD) Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 171.10409545898438,
+      "price": 171.25999450683594,
       "ath": 190.35000610351562,
       "currency": "USD",
       "firstPriceLevel": {
@@ -466,15 +466,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.5150939042297464,
+          "percent": -0.42444965580115124,
           "date": "2026-12-11"
         },
         "7d": {
-          "percent": -1.9910106172607467,
+          "percent": -1.9017111292229272,
           "date": "2026-12-07"
         },
         "30d": {
-          "percent": -5.472570216269168,
+          "percent": -5.386442901434252,
           "date": "2026-11-13"
         }
       }
@@ -514,7 +514,7 @@ window.dashboardData = {
       "key": "IE00BYXG2H39",
       "name": "iShares Nasdaq US Biotechnology UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 10.850000381469727,
+      "price": 10.880000114440918,
       "ath": 11.461999893188477,
       "currency": "USD",
       "firstPriceLevel": {
@@ -526,15 +526,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": -1.138952124421344,
+          "percent": -0.8656060476244565,
           "date": "2026-12-11"
         },
         "7d": {
-          "percent": -2.47190668341819,
+          "percent": -2.2022461623288248,
           "date": "2026-12-07"
         },
         "30d": {
-          "percent": 3.629418383470151,
+          "percent": 3.9159487770334067,
           "date": "2026-11-13"
         }
       }
