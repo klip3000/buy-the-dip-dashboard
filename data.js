@@ -1,5 +1,5 @@
 window.dashboardData = {
-  "updatedTimeLabel": "11:37 CET",
+  "updatedTimeLabel": "12:07 CET",
   "updatedAtLabel": "24 Dec 2026 · last bot update",
   "assets": [
     {
@@ -424,7 +424,7 @@ window.dashboardData = {
       "key": "IE00B8GKDB10",
       "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 69.93499755859375,
+      "price": 69.94499969482422,
       "ath": 70.83000183105469,
       "currency": "GBP",
       "firstPriceLevel": {
@@ -436,15 +436,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": 0.35875727740364294,
+          "percent": 0.37311063405269795,
           "date": "2026-12-23"
         },
         "7d": {
-          "percent": 2.7322815919708754,
+          "percent": 2.7469744111833005,
           "date": "2026-12-17"
         },
         "30d": {
-          "percent": 3.1870099359423643,
+          "percent": 3.2017677906163167,
           "date": "2026-11-24"
         }
       }
@@ -454,7 +454,7 @@ window.dashboardData = {
       "key": "IE00B3RBWM25",
       "name": "Vanguard FTSE All-World UCITS ETF (USD) Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 176.35000610351562,
+      "price": 176.33999633789062,
       "ath": 190.35000610351562,
       "currency": "USD",
       "firstPriceLevel": {
@@ -466,15 +466,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": 0.7368951004869562,
+          "percent": 0.7311771947605905,
           "date": "2026-12-23"
         },
         "7d": {
-          "percent": 2.780046754608212,
+          "percent": 2.7742128779802977,
           "date": "2026-12-17"
         },
         "30d": {
-          "percent": 2.810008370850925,
+          "percent": 2.804172793578008,
           "date": "2026-11-24"
         }
       }
@@ -514,27 +514,27 @@ window.dashboardData = {
       "key": "IE00BYXG2H39",
       "name": "iShares Nasdaq US Biotechnology UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 11.005000114440918,
+      "price": 11.029999732971191,
       "ath": 11.461999893188477,
       "currency": "USD",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-12-01",
-        "close": 11.010000228881836,
+        "date": "2026-12-02",
+        "close": 11.194999694824219,
         "historyStart": "2017-10-19",
         "monthsAgo": 0
       },
       "priceChanges": {
         "1session": {
-          "percent": 1.1488970467388837,
+          "percent": 1.3786729499311257,
           "date": "2026-12-23"
         },
         "7d": {
-          "percent": -0.36215447330670836,
+          "percent": -0.13581116540640759,
           "date": "2026-12-17"
         },
         "30d": {
-          "percent": 2.8985547308310933,
+          "percent": 3.1323052613932756,
           "date": "2026-11-24"
         }
       }
