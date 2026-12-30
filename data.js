@@ -1,5 +1,5 @@
 window.dashboardData = {
-  "updatedTimeLabel": "14:37 CET",
+  "updatedTimeLabel": "15:07 CET",
   "updatedAtLabel": "30 Dec 2026 · last bot update",
   "assets": [
     {
@@ -385,7 +385,7 @@ window.dashboardData = {
       "key": "NL0011683594",
       "name": "VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 57.220001220703125,
+      "price": 57.18000030517578,
       "ath": 57.83000183105469,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -397,15 +397,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": 0.26283778987388207,
+          "percent": 0.19274682134182708,
           "date": "2026-12-29"
         },
         "7d": {
-          "percent": 1.3820032122130899,
+          "percent": 1.3111298661807602,
           "date": "2026-12-23"
         },
         "30d": {
-          "percent": 1.4179423568257965,
+          "percent": 1.3470438867344559,
           "date": "2026-11-30"
         }
       }
@@ -415,7 +415,7 @@ window.dashboardData = {
       "key": "IE00B8GKDB10",
       "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 70.61473846435547,
+      "price": 70.5615005493164,
       "ath": 70.83000183105469,
       "currency": "GBP",
       "firstPriceLevel": {
@@ -427,15 +427,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": 0.3477841526520642,
+          "percent": 0.2721298781584558,
           "date": "2026-12-29"
         },
         "7d": {
-          "percent": 1.334205264167454,
+          "percent": 1.2578073063512107,
           "date": "2026-12-23"
         },
         "30d": {
-          "percent": 1.5966351410551693,
+          "percent": 1.5200393319150685,
           "date": "2026-11-30"
         }
       }
@@ -445,27 +445,27 @@ window.dashboardData = {
       "key": "IE00B3RBWM25",
       "name": "Vanguard FTSE All-World UCITS ETF (USD) Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 176.6999969482422,
+      "price": 176.6300048828125,
       "ath": 190.35000610351562,
       "currency": "USD",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-05-01",
-        "close": 177.63999938964844,
+        "date": "2026-04-17",
+        "close": 176.6699981689453,
         "historyStart": "2012-05-22",
-        "monthsAgo": 7
+        "monthsAgo": 8
       },
       "priceChanges": {
         "1session": {
-          "percent": 0.14168319882337244,
+          "percent": 0.1020163999340351,
           "date": "2026-12-29"
         },
         "7d": {
-          "percent": 0.9368213255569913,
+          "percent": 0.8968395670708507,
           "date": "2026-12-23"
         },
         "30d": {
-          "percent": 0.25531741744238,
+          "percent": 0.21560560726949785,
           "date": "2026-11-30"
         }
       }
@@ -502,7 +502,7 @@ window.dashboardData = {
       "key": "IE00BYXG2H39",
       "name": "iShares Nasdaq US Biotechnology UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 10.960000038146973,
+      "price": 10.949999809265137,
       "ath": 11.461999893188477,
       "currency": "USD",
       "firstPriceLevel": {
@@ -514,15 +514,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": 0.412277383886539,
+          "percent": 0.32065824584910363,
           "date": "2026-12-29"
         },
         "7d": {
-          "percent": 0.7352934086817919,
+          "percent": 0.6433795412493559,
           "date": "2026-12-23"
         },
         "30d": {
-          "percent": 1.57553361348437,
+          "percent": 1.4828530859849254,
           "date": "2026-11-30"
         }
       }
