@@ -1,5 +1,5 @@
 window.dashboardData = {
-  "updatedTimeLabel": "16:38 CET",
+  "updatedTimeLabel": "17:07 CET",
   "updatedAtLabel": "30 Dec 2026 · last bot update",
   "assets": [
     {
@@ -184,7 +184,7 @@ window.dashboardData = {
       "key": "IE00BYXVGZ48",
       "name": "Fidelity Global Quality Income UCITS ETF INC-USD",
       "category": "COMD-DIVIDENS",
-      "price": 11.265000343322754,
+      "price": 11.239999771118164,
       "ath": 12.045000076293945,
       "currency": "USD",
       "firstPriceLevel": {
@@ -196,15 +196,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": 0.08885143296448739,
+          "percent": -0.13327714944674218,
           "date": "2026-12-29"
         },
         "7d": {
-          "percent": 1.0087441308732847,
+          "percent": 0.7845740177817362,
           "date": "2026-12-23"
         },
         "30d": {
-          "percent": -0.7488989893405296,
+          "percent": -0.969168340568094,
           "date": "2026-11-30"
         }
       }
@@ -385,27 +385,27 @@ window.dashboardData = {
       "key": "NL0011683594",
       "name": "VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 57.27000045776367,
+      "price": 57.220001220703125,
       "ath": 57.83000183105469,
       "currency": "EUR",
       "firstPriceLevel": {
         "status": "found",
-        "date": "2026-11-13",
-        "close": 57.470001220703125,
+        "date": "2026-11-12",
+        "close": 57.2599983215332,
         "historyStart": "2016-05-23",
         "monthsAgo": 1
       },
       "priceChanges": {
         "1session": {
-          "percent": 0.35044815841762667,
+          "percent": 0.26283778987388207,
           "date": "2026-12-29"
         },
         "7d": {
-          "percent": 1.470591515326336,
+          "percent": 1.3820032122130899,
           "date": "2026-12-23"
         },
         "30d": {
-          "percent": 1.5065620638148536,
+          "percent": 1.4179423568257965,
           "date": "2026-11-30"
         }
       }
@@ -415,7 +415,7 @@ window.dashboardData = {
       "key": "IE00B8GKDB10",
       "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 70.6050033569336,
+      "price": 70.37000274658203,
       "ath": 70.83000183105469,
       "currency": "GBP",
       "firstPriceLevel": {
@@ -427,15 +427,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": 0.33394998036002654,
+          "percent": 0.0,
           "date": "2026-12-29"
         },
         "7d": {
-          "percent": 1.3202351016318392,
+          "percent": 0.9830023850001535,
           "date": "2026-12-23"
         },
         "30d": {
-          "percent": 1.5826287993436772,
+          "percent": 1.2445227355526889,
           "date": "2026-11-30"
         }
       }
@@ -445,7 +445,7 @@ window.dashboardData = {
       "key": "IE00B3RBWM25",
       "name": "Vanguard FTSE All-World UCITS ETF (USD) Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 176.5,
+      "price": 175.97000122070312,
       "ath": 190.35000610351562,
       "currency": "USD",
       "firstPriceLevel": {
@@ -457,15 +457,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": 0.02833836929589939,
+          "percent": -0.2720293203971269,
           "date": "2026-12-29"
         },
         "7d": {
-          "percent": 0.8225765231855808,
+          "percent": 0.5198238745575123,
           "date": "2026-12-23"
         },
         "30d": {
-          "percent": 0.14184397163119478,
+          "percent": -0.15886455562943436,
           "date": "2026-11-30"
         }
       }
@@ -502,7 +502,7 @@ window.dashboardData = {
       "key": "IE00BYXG2H39",
       "name": "iShares Nasdaq US Biotechnology UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 10.869999885559082,
+      "price": 10.885000228881836,
       "ath": 11.461999893188477,
       "currency": "USD",
       "firstPriceLevel": {
@@ -514,15 +514,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.4122773838865501,
+          "percent": -0.27484867683039704,
           "date": "2026-12-29"
         },
         "7d": {
-          "percent": -0.09191386743243601,
+          "percent": 0.045956933716206905,
           "date": "2026-12-23"
         },
         "30d": {
-          "percent": 0.7414265429924516,
+          "percent": 0.8804473342416408,
           "date": "2026-11-30"
         }
       }
