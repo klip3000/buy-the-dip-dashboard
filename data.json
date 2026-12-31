@@ -1,5 +1,5 @@
 {
-  "updatedTimeLabel": "13:08 CET",
+  "updatedTimeLabel": "13:37 CET",
   "updatedAtLabel": "31 Dec 2026 · last bot update",
   "assets": [
     {
@@ -394,7 +394,7 @@
       "key": "NL0011683594",
       "name": "VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 56.90999984741211,
+      "price": 57.029998779296875,
       "ath": 57.83000183105469,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -406,15 +406,15 @@
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.5069946008029458,
+          "percent": -0.2972062611452331,
           "date": "2026-12-30"
         },
         "7d": {
-          "percent": 0.4589555419772129,
+          "percent": 0.6707806587513909,
           "date": "2026-12-24"
         },
         "30d": {
-          "percent": 0.0,
+          "percent": 0.21085737516519654,
           "date": "2026-12-01"
         }
       }
@@ -424,7 +424,7 @@
       "key": "IE00B8GKDB10",
       "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 70.125,
+      "price": 70.12999725341797,
       "ath": 70.83000183105469,
       "currency": "GBP",
       "firstPriceLevel": {
@@ -436,15 +436,15 @@
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.4401186474605412,
+          "percent": -0.4330238031485023,
           "date": "2026-12-30"
         },
         "7d": {
-          "percent": 0.3075330090522632,
+          "percent": 0.314681132577066,
           "date": "2026-12-24"
         },
         "30d": {
-          "percent": 0.04279731617724547,
+          "percent": 0.04992657408573464,
           "date": "2026-12-01"
         }
       }
@@ -454,7 +454,7 @@
       "key": "IE00B3RBWM25",
       "name": "Vanguard FTSE All-World UCITS ETF (USD) Distributing",
       "category": "COMD-DIVIDENS",
-      "price": 174.82000732421875,
+      "price": 174.77000427246094,
       "ath": 190.35000610351562,
       "currency": "USD",
       "firstPriceLevel": {
@@ -466,15 +466,15 @@
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.4725229724486968,
+          "percent": -0.5009904096791695,
           "date": "2026-12-30"
         },
         "7d": {
-          "percent": -0.9406099521234723,
+          "percent": -0.9689435043494177,
           "date": "2026-12-24"
         },
         "30d": {
-          "percent": -1.9242595656556838,
+          "percent": -1.9523117686053637,
           "date": "2026-12-01"
         }
       }
