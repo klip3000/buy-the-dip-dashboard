@@ -1,5 +1,5 @@
 window.dashboardData = {
-  "updatedTimeLabel": "15:07 CET",
+  "updatedTimeLabel": "15:37 CET",
   "updatedAtLabel": "31 Dec 2026 · last bot update",
   "assets": [
     {
