@@ -1,5 +1,5 @@
 window.dashboardData = {
-  "updatedTimeLabel": "17:07 CET",
+  "updatedTimeLabel": "17:37 CET",
   "updatedAtLabel": "31 Dec 2026 · last bot update",
   "assets": [
     {
@@ -364,7 +364,7 @@ window.dashboardData = {
       "key": "LU0671493277",
       "name": "UBS MSCI EMU Small Cap UCITS ETF EUR dis",
       "category": "COMD-DIVIDENS",
-      "price": 153.8699951171875,
+      "price": 153.8300018310547,
       "ath": 160.0399932861328,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -376,15 +376,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.36908010567728855,
+          "percent": -0.39497578393460353,
           "date": "2026-12-30"
         },
         "7d": {
-          "percent": 0.6278146832037645,
+          "percent": 0.6016598959596386,
           "date": "2026-12-24"
         },
         "30d": {
-          "percent": 4.170325721569412,
+          "percent": 4.1432501787388665,
           "date": "2026-12-01"
         }
       }
