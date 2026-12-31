@@ -1,5 +1,5 @@
 window.dashboardData = {
-  "updatedTimeLabel": "14:07 CET",
+  "updatedTimeLabel": "14:37 CET",
   "updatedAtLabel": "31 Dec 2026 · last bot update",
   "assets": [
     {
@@ -394,7 +394,7 @@ window.dashboardData = {
       "key": "NL0011683594",
       "name": "VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF",
       "category": "COMD-DIVIDENS",
-      "price": 56.9900016784668,
+      "price": 56.90999984741211,
       "ath": 57.83000183105469,
       "currency": "EUR",
       "firstPriceLevel": {
@@ -406,15 +406,15 @@ window.dashboardData = {
       },
       "priceChanges": {
         "1session": {
-          "percent": -0.36713126166375565,
+          "percent": -0.5069946008029458,
           "date": "2026-12-30"
         },
         "7d": {
-          "percent": 0.6001767756927068,
+          "percent": 0.4589555419772129,
           "date": "2026-12-24"
         },
         "30d": {
-          "percent": 0.1405760521335342,
+          "percent": 0.0,
           "date": "2026-12-01"
         }
       }
